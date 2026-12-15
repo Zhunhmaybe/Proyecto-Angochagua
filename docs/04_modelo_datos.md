@@ -1,6 +1,6 @@
 # Issue #4: Normalizar, hacer el diagrama ER y el diccionario
 
-**Hito 1: Análisis y diseño** · Rama: `feature/modelo-datos` · Se integra a `develop` con un pull request revisado por otro integrante.
+**Hito 1: Análisis y diseño** · Rama: `feature/modelo-datos` · Se integra a `develop` con un pull request revisado por otro integrante..
 
 ---
 
@@ -8,7 +8,2272 @@
 
 ### 3.1 Revisión de la propuesta del compañero
 
-La propuesta tiene una buena base: catálogo genérico, maestros de informante, plato e ingrediente, y tablas N:M para meses, significados e ingredientes por paso. La mantuvimos y la corregimos así:
+La propuesta tiene una buena base: catálogo genérico, maestros de informante, plato e ingrediente, y tablas N:M para meses, significados e ingredientes por paso. La mantuvimos y la corregimos así:tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git init
+Initialized empty Git repository in /home/tebogodev/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua/.git/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git remote add origin https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+error: pathspec 'feature/arquitectura' did not match any file(s) known to git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git fetch origin
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 3 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 9.33 KiB | 9.33 MiB/s, done.
+From https://github.com/Zhunhmaybe/Proyecto-Angochagua
+ * [new branch]      develop              -> origin/develop
+ * [new branch]      feature/arquitectura -> origin/feature/arquitectura
+ * [new branch]      feature/hallazgos    -> origin/feature/hallazgos
+ * [new branch]      feature/modelo-datos -> origin/feature/modelo-datos
+ * [new branch]      feature/requisitos   -> origin/feature/requisitos
+ * [new branch]      feature/scripts-sql  -> origin/feature/scripts-sql
+ * [new branch]      main                 -> origin/main
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+branch 'feature/arquitectura' set up to track 'origin/feature/arquitectura'.
+Switched to a new branch 'feature/arquitectura'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	"Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+	Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+	Hito1.md
+	Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+	db/
+	docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   docs/06_arquitectura.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	"Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+	Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+	Hito1.md
+	Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+	db/
+	docs/01_hallazgos.md
+	docs/03_requisitos.md
+	docs/04_modelo_datos.md
+	docs/05_scripts_sql.md
+
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Arquitectura del proyecto"
+[feature/arquitectura b71dfbb] Arquitectura del proyecto
+ 1 file changed, 41 insertions(+)
+ create mode 100644 docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 1.58 KiB | 1.58 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..b71dfbb  feature/arquitectura -> feature/arquitectura
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/modelo-datos
+branch 'feature/modelo-datos' set up to track 'origin/feature/modelo-datos'.
+Switched to a new branch 'feature/modelo-datos'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Modelo de la base de datos, ya normalizado"
+[feature/modelo-datos a88c311] Modelo de la base de datos, ya normalizado
+ 1 file changed, 383 insertions(+)
+ create mode 100644 docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 4.98 KiB | 4.98 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..a88c311  feature/modelo-datos -> feature/modelo-datos
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout main 
+branch 'main' set up to track 'origin/main'.
+Switched to a new branch 'main'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	"Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+	Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+	Hito1.md
+	Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+	db/
+	docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Subiendo carpeta para los documentos"
+[main a4ee289] Subiendo carpeta para los documentos
+ 3 files changed, 131 insertions(+)
+ create mode 100644 docs/01_hallazgos.md
+ create mode 100644 docs/03_requisitos.md
+ create mode 100644 docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git reset
+Unstaged changes after reset:
+D	docs/01_hallazgos.md
+D	docs/03_requisitos.md
+D	docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	deleted:    docs/01_hallazgos.md
+	deleted:    docs/03_requisitos.md
+	deleted:    docs/05_scripts_sql.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	01_hallazgos.md
+	03_requisitos.md
+	05_scripts_sql.md
+	"Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+	Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+	Hito1.md
+	Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+	db/
+
+no changes added to commit (use "git add" and/or "git commit -a")
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Carpeta para los documentos"
+[main b229a4c] Carpeta para los documentos
+ 3 files changed, 131 deletions(-)
+ delete mode 100644 docs/01_hallazgos.md
+ delete mode 100644 docs/03_requisitos.md
+ delete mode 100644 docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ 
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git init
+Initialized empty Git repository in /home/tebogodev/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua/.git/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git remote add origin https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+error: pathspec 'feature/arquitectura' did not match any file(s) known to git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git fetch origin
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 3 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 9.33 KiB | 9.33 MiB/s, done.
+From https://github.com/Zhunhmaybe/Proyecto-Angochagua
+ * [new branch]      develop              -> origin/develop
+ * [new branch]      feature/arquitectura -> origin/feature/arquitectura
+ * [new branch]      feature/hallazgos    -> origin/feature/hallazgos
+ * [new branch]      feature/modelo-datos -> origin/feature/modelo-datos
+ * [new branch]      feature/requisitos   -> origin/feature/requisitos
+ * [new branch]      feature/scripts-sql  -> origin/feature/scripts-sql
+ * [new branch]      main                 -> origin/main
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+branch 'feature/arquitectura' set up to track 'origin/feature/arquitectura'.
+Switched to a new branch 'feature/arquitectura'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   docs/06_arquitectura.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/01_hallazgos.md
+        docs/03_requisitos.md
+        docs/04_modelo_datos.md
+        docs/05_scripts_sql.md
+
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Arquitectura del proyecto"
+[feature/arquitectura b71dfbb] Arquitectura del proyecto
+ 1 file changed, 41 insertions(+)
+ create mode 100644 docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 1.58 KiB | 1.58 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..b71dfbb  feature/arquitectura -> feature/arquitectura
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/modelo-datos
+branch 'feature/modelo-datos' set up to track 'origin/feature/modelo-datos'.
+Switched to a new branch 'feature/modelo-datos'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Modelo de la base de datos, ya normalizado"
+[feature/modelo-datos a88c311] Modelo de la base de datos, ya normalizado
+ 1 file changed, 383 insertions(+)
+ create mode 100644 docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 4.98 KiB | 4.98 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..a88c311  feature/modelo-datos -> feature/modelo-datos
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout main 
+branch 'main' set up to track 'origin/main'.
+Switched to a new branch 'main'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Subiendo carpeta para los documentos"
+[main a4ee289] Subiendo carpeta para los documentos
+ 3 files changed, 131 insertions(+)
+ create mode 100644 docs/01_hallazgos.md
+ create mode 100644 docs/03_requisitos.md
+ create mode 100644 docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git reset
+Unstaged changes after reset:
+D       docs/01_hallazgos.md
+D       docs/03_requisitos.md
+D       docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        deleted:    docs/01_hallazgos.md
+        deleted:    docs/03_requisitos.md
+        deleted:    docs/05_scripts_sql.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        01_hallazgos.md
+        03_requisitos.md
+        05_scripts_sql.md
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+
+no changes added to commit (use "git add" and/or "git commit -a")
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Carpeta para los documentos"
+[main b229a4c] Carpeta para los documentos
+ 3 files changed, 131 deletions(-)
+ delete mode 100644 docs/01_hallazgos.md
+ delete mode 100644 docs/03_requisitos.md
+ delete mode 100644 docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ 
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git init
+Initialized empty Git repository in /home/tebogodev/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua/.git/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git remote add origin https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+error: pathspec 'feature/arquitectura' did not match any file(s) known to git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git fetch origin
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 3 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 9.33 KiB | 9.33 MiB/s, done.
+From https://github.com/Zhunhmaybe/Proyecto-Angochagua
+ * [new branch]      develop              -> origin/develop
+ * [new branch]      feature/arquitectura -> origin/feature/arquitectura
+ * [new branch]      feature/hallazgos    -> origin/feature/hallazgos
+ * [new branch]      feature/modelo-datos -> origin/feature/modelo-datos
+ * [new branch]      feature/requisitos   -> origin/feature/requisitos
+ * [new branch]      feature/scripts-sql  -> origin/feature/scripts-sql
+ * [new branch]      main                 -> origin/main
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+branch 'feature/arquitectura' set up to track 'origin/feature/arquitectura'.
+Switched to a new branch 'feature/arquitectura'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   docs/06_arquitectura.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/01_hallazgos.md
+        docs/03_requisitos.md
+        docs/04_modelo_datos.md
+        docs/05_scripts_sql.md
+
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Arquitectura del proyecto"
+[feature/arquitectura b71dfbb] Arquitectura del proyecto
+ 1 file changed, 41 insertions(+)
+ create mode 100644 docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 1.58 KiB | 1.58 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..b71dfbb  feature/arquitectura -> feature/arquitectura
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/modelo-datos
+branch 'feature/modelo-datos' set up to track 'origin/feature/modelo-datos'.
+Switched to a new branch 'feature/modelo-datos'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Modelo de la base de datos, ya normalizado"
+[feature/modelo-datos a88c311] Modelo de la base de datos, ya normalizado
+ 1 file changed, 383 insertions(+)
+ create mode 100644 docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 4.98 KiB | 4.98 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..a88c311  feature/modelo-datos -> feature/modelo-datos
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout main 
+branch 'main' set up to track 'origin/main'.
+Switched to a new branch 'main'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+                                                                                       git commit -m "Carpeta para los documentos"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git init
+Initialized empty Git repository in /home/tebogodev/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua/.git/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git remote add origin https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+error: pathspec 'feature/arquitectura' did not match any file(s) known to git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git fetch origin
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 3 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 9.33 KiB | 9.33 MiB/s, done.
+From https://github.com/Zhunhmaybe/Proyecto-Angochagua
+ * [new branch]      develop              -> origin/develop
+ * [new branch]      feature/arquitectura -> origin/feature/arquitectura
+ * [new branch]      feature/hallazgos    -> origin/feature/hallazgos
+ * [new branch]      feature/modelo-datos -> origin/feature/modelo-datos
+ * [new branch]      feature/requisitos   -> origin/feature/requisitos
+ * [new branch]      feature/scripts-sql  -> origin/feature/scripts-sql
+ * [new branch]      main                 -> origin/main
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+branch 'feature/arquitectura' set up to track 'origin/feature/arquitectura'.
+Switched to a new branch 'feature/arquitectura'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   docs/06_arquitectura.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/01_hallazgos.md
+        docs/03_requisitos.md
+        docs/04_modelo_datos.md
+        docs/05_scripts_sql.md
+
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Arquitectura del proyecto"
+[feature/arquitectura b71dfbb] Arquitectura del proyecto
+ 1 file changed, 41 insertions(+)
+ create mode 100644 docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 1.58 KiB | 1.58 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..b71dfbb  feature/arquitectura -> feature/arquitectura
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/modelo-datos
+branch 'feature/modelo-datos' set up to track 'origin/feature/modelo-datos'.
+Switched to a new branch 'feature/modelo-datos'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Modelo de la base de datos, ya normalizado"
+[feature/modelo-datos a88c311] Modelo de la base de datos, ya normalizado
+ 1 file changed, 383 insertions(+)
+ create mode 100644 docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 4.98 KiB | 4.98 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..a88c311  feature/modelo-datos -> feature/modelo-datos
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout main 
+branch 'main' set up to track 'origin/main'.
+Switched to a new branch 'main'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Subiendo carpeta para los documentos"
+[main a4ee289] Subiendo carpeta para los documentos
+ 3 files changed, 131 insertions(+)
+ create mode 100644 docs/01_hallazgos.md
+ create mode 100644 docs/03_requisitos.md
+ create mode 100644 docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git reset
+Unstaged changes after reset:
+D       docs/01_hallazgos.md
+D       docs/03_requisitos.md
+D       docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        deleted:    docs/01_hallazgos.md
+        deleted:    docs/03_requisitos.md
+        deleted:    docs/05_scripts_sql.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        01_hallazgos.md
+        03_requisitos.md
+        05_scripts_sql.md
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+
+no changes added to commit (use "git add" and/or "git commit -a")
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Carpeta para los documentos"
+[main b229a4c] Carpeta para los documentos
+ 3 files changed, 131 deletions(-)
+ delete mode 100644 docs/01_hallazgos.md
+ delete mode 100644 docs/03_requisitos.md
+ delete mode 100644 docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ 
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git init
+Initialized empty Git repository in /home/tebogodev/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua/.git/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git remote add origin https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+error: pathspec 'feature/arquitectura' did not match any file(s) known to git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git fetch origin
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 3 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 9.33 KiB | 9.33 MiB/s, done.
+From https://github.com/Zhunhmaybe/Proyecto-Angochagua
+ * [new branch]      develop              -> origin/develop
+ * [new branch]      feature/arquitectura -> origin/feature/arquitectura
+ * [new branch]      feature/hallazgos    -> origin/feature/hallazgos
+ * [new branch]      feature/modelo-datos -> origin/feature/modelo-datos
+ * [new branch]      feature/requisitos   -> origin/feature/requisitos
+ * [new branch]      feature/scripts-sql  -> origin/feature/scripts-sql
+ * [new branch]      main                 -> origin/main
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+branch 'feature/arquitectura' set up to track 'origin/feature/arquitectura'.
+Switched to a new branch 'feature/arquitectura'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   docs/06_arquitectura.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/01_hallazgos.md
+        docs/03_requisitos.md
+        docs/04_modelo_datos.md
+        docs/05_scripts_sql.md
+
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Arquitectura del proyecto"
+[feature/arquitectura b71dfbb] Arquitectura del proyecto
+ 1 file changed, 41 insertions(+)
+ create mode 100644 docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 1.58 KiB | 1.58 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..b71dfbb  feature/arquitectura -> feature/arquitectura
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/modelo-datos
+branch 'feature/modelo-datos' set up to track 'origin/feature/modelo-datos'.
+Switched to a new branch 'feature/modelo-datos'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Modelo de la base de datos, ya normalizado"
+[feature/modelo-datos a88c311] Modelo de la base de datos, ya normalizado
+ 1 file changed, 383 insertions(+)
+ create mode 100644 docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 4.98 KiB | 4.98 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..a88c311  feature/modelo-datos -> feature/modelo-datos
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout main 
+branch 'main' set up to track 'origin/main'.
+Switched to a new branch 'main'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Subiendo carpeta para los documentos"
+[main a4ee289] Subiendo carpeta para los documentos
+ 3 files changed, 131 insertions(+)
+ create mode 100644 docs/01_hallazgos.md
+ create mode 100644 docs/03_requisitos.md
+ create mode 100644 docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git reset
+Unstaged changes after reset:
+D       docs/01_hallazgos.md
+D       docs/03_requisitos.md
+D       docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        deleted:    docs/01_hallazgos.md
+        deleted:    docs/03_requisitos.md
+        deleted:    docs/05_scripts_sql.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        01_hallazgos.md
+        03_requisitos.md
+        05_scripts_sql.md
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+
+no changes added to commit (use "git add" and/or "git commit -a")
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Carpeta para los documentos"
+[main b229a4c] Carpeta para los documentos
+ 3 files changed, 131 deletions(-)
+ delete mode 100644 docs/01_hallazgos.md
+ delete mode 100644 docs/03_requisitos.md
+ delete mode 100644 docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ 
+^C
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ ^C
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ ^C
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	01_hallazgos.md
+	03_requisitos.md
+	05_scripts_sql.md
+	"Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+	Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+	Hito1.md
+	Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+	db/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git reset origin/main
+mkdir -p docs
+touch docs/.gitkeep
+git add docs/.gitkeep
+git commit -m "Agrega carpeta docs"
+git push
+[main c68297b] Agrega carpeta docs
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 docs/.gitkeep
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (4/4), 337 bytes | 337.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..c68297b  main -> main
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/
+error: pathspec 'feature/' did not match any file(s) known to git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura 
+Switched to branch 'feature/arquitectura'
+Your branch is up to date with 'origin/feature/arquitectura'.
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	01_hallazgos.md
+	03_requisitos.md
+	05_scripts_sql.md
+	"Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+	Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+	Hito1.md
+	Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+	db/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git pull origin main
+From https://github.com/Zhunhmaybe/Proyecto-Angochagua
+ * branch            main       -> FETCH_HEAD
+hint: You have divergent branches and need to specify how to reconcile them.
+hint: You can do so by running one of the following commands sometime before
+hint: your next pull:
+hint:
+hint:   git config pull.rebase false  # merge
+hint:   git config pull.rebase true   # rebase
+hint:   git config pull.ff only       # fast-forward only
+hint:
+hint: You can replace "git config" with "git config --global" to set a default
+hint: preference for all repositories. You can also pass --rebase, --no-rebase,
+hint: or --ff-only on the command line to override the configured default per
+hint: invocation.
+fatal: Need to specify how to reconcile divergent branches.
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ 
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git init
+Initialized empty Git repository in /home/tebogodev/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua/.git/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git remote add origin https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+error: pathspec 'feature/arquitectura' did not match any file(s) known to git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git fetch origin
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 3 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 9.33 KiB | 9.33 MiB/s, done.
+From https://github.com/Zhunhmaybe/Proyecto-Angochagua
+ * [new branch]      develop              -> origin/develop
+ * [new branch]      feature/arquitectura -> origin/feature/arquitectura
+ * [new branch]      feature/hallazgos    -> origin/feature/hallazgos
+ * [new branch]      feature/modelo-datos -> origin/feature/modelo-datos
+ * [new branch]      feature/requisitos   -> origin/feature/requisitos
+ * [new branch]      feature/scripts-sql  -> origin/feature/scripts-sql
+ * [new branch]      main                 -> origin/main
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+branch 'feature/arquitectura' set up to track 'origin/feature/arquitectura'.
+Switched to a new branch 'feature/arquitectura'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   docs/06_arquitectura.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/01_hallazgos.md
+        docs/03_requisitos.md
+        docs/04_modelo_datos.md
+        docs/05_scripts_sql.md
+
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Arquitectura del proyecto"
+[feature/arquitectura b71dfbb] Arquitectura del proyecto
+ 1 file changed, 41 insertions(+)
+ create mode 100644 docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 1.58 KiB | 1.58 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..b71dfbb  feature/arquitectura -> feature/arquitectura
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/modelo-datos
+branch 'feature/modelo-datos' set up to track 'origin/feature/modelo-datos'.
+Switched to a new branch 'feature/modelo-datos'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Modelo de la base de datos, ya normalizado"
+[feature/modelo-datos a88c311] Modelo de la base de datos, ya normalizado
+ 1 file changed, 383 insertions(+)
+ create mode 100644 docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 4.98 KiB | 4.98 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..a88c311  feature/modelo-datos -> feature/modelo-datos
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout main 
+branch 'main' set up to track 'origin/main'.
+Switched to a new branch 'main'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Subiendo carpeta para los documentos"
+[main a4ee289] Subiendo carpeta para los documentos
+ 3 files changed, 131 insertions(+)
+ create mode 100644 docs/01_hallazgos.md
+ create mode 100644 docs/03_requisitos.md
+ create mode 100644 docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git reset
+Unstaged changes after reset:
+D       docs/01_hallazgos.md
+D       docs/03_requisitos.md
+D       docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        deleted:    docs/01_hallazgos.md
+        deleted:    docs/03_requisitos.md
+        deleted:    docs/05_scripts_sql.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        01_hallazgos.md
+        03_requisitos.md
+        05_scripts_sql.md
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+
+no changes added to commit (use "git add" and/or "git commit -a")
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Carpeta para los documentos"
+[main b229a4c] Carpeta para los documentos
+ 3 files changed, 131 deletions(-)
+ delete mode 100644 docs/01_hallazgos.md
+ delete mode 100644 docs/03_requisitos.md
+ delete mode 100644 docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ 
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git init
+Initialized empty Git repository in /home/tebogodev/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua/.git/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git remote add origin https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+error: pathspec 'feature/arquitectura' did not match any file(s) known to git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git fetch origin
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 3 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 9.33 KiB | 9.33 MiB/s, done.
+From https://github.com/Zhunhmaybe/Proyecto-Angochagua
+ * [new branch]      develop              -> origin/develop
+ * [new branch]      feature/arquitectura -> origin/feature/arquitectura
+ * [new branch]      feature/hallazgos    -> origin/feature/hallazgos
+ * [new branch]      feature/modelo-datos -> origin/feature/modelo-datos
+ * [new branch]      feature/requisitos   -> origin/feature/requisitos
+ * [new branch]      feature/scripts-sql  -> origin/feature/scripts-sql
+ * [new branch]      main                 -> origin/main
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+branch 'feature/arquitectura' set up to track 'origin/feature/arquitectura'.
+Switched to a new branch 'feature/arquitectura'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   docs/06_arquitectura.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/01_hallazgos.md
+        docs/03_requisitos.md
+        docs/04_modelo_datos.md
+        docs/05_scripts_sql.md
+
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Arquitectura del proyecto"
+[feature/arquitectura b71dfbb] Arquitectura del proyecto
+ 1 file changed, 41 insertions(+)
+ create mode 100644 docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 1.58 KiB | 1.58 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..b71dfbb  feature/arquitectura -> feature/arquitectura
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/modelo-datos
+branch 'feature/modelo-datos' set up to track 'origin/feature/modelo-datos'.
+Switched to a new branch 'feature/modelo-datos'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Modelo de la base de datos, ya normalizado"
+[feature/modelo-datos a88c311] Modelo de la base de datos, ya normalizado
+ 1 file changed, 383 insertions(+)
+ create mode 100644 docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 4.98 KiB | 4.98 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..a88c311  feature/modelo-datos -> feature/modelo-datos
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout main 
+branch 'main' set up to track 'origin/main'.
+Switched to a new branch 'main'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Subiendo carpeta para los documentos"
+[main a4ee289] Subiendo carpeta para los documentos
+ 3 files changed, 131 insertions(+)
+ create mode 100644 docs/01_hallazgos.md
+ create mode 100644 docs/03_requisitos.md
+ create mode 100644 docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git reset
+Unstaged changes after reset:
+D       docs/01_hallazgos.md
+D       docs/03_requisitos.md
+D       docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        deleted:    docs/01_hallazgos.md
+        deleted:    docs/03_requisitos.md
+        deleted:    docs/05_scripts_sql.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        01_hallazgos.md
+        03_requisitos.md
+        05_scripts_sql.md
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+
+no changes added to commit (use "git add" and/or "git commit -a")
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Carpeta para los documentos"
+[main b229a4c] Carpeta para los documentos
+ 3 files changed, 131 deletions(-)
+ delete mode 100644 docs/01_hallazgos.md
+ delete mode 100644 docs/03_requisitos.md
+ delete mode 100644 docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ 
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git init
+Initialized empty Git repository in /home/tebogodev/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua/.git/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git remote add origin https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+error: pathspec 'feature/arquitectura' did not match any file(s) known to git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git fetch origin
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 3 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 9.33 KiB | 9.33 MiB/s, done.
+From https://github.com/Zhunhmaybe/Proyecto-Angochagua
+ * [new branch]      develop              -> origin/develop
+ * [new branch]      feature/arquitectura -> origin/feature/arquitectura
+ * [new branch]      feature/hallazgos    -> origin/feature/hallazgos
+ * [new branch]      feature/modelo-datos -> origin/feature/modelo-datos
+ * [new branch]      feature/requisitos   -> origin/feature/requisitos
+ * [new branch]      feature/scripts-sql  -> origin/feature/scripts-sql
+ * [new branch]      main                 -> origin/main
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+branch 'feature/arquitectura' set up to track 'origin/feature/arquitectura'.
+Switched to a new branch 'feature/arquitectura'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   docs/06_arquitectura.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/01_hallazgos.md
+        docs/03_requisitos.md
+        docs/04_modelo_datos.md
+        docs/05_scripts_sql.md
+
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Arquitectura del proyecto"
+[feature/arquitectura b71dfbb] Arquitectura del proyecto
+ 1 file changed, 41 insertions(+)
+ create mode 100644 docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 1.58 KiB | 1.58 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..b71dfbb  feature/arquitectura -> feature/arquitectura
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/modelo-datos
+branch 'feature/modelo-datos' set up to track 'origin/feature/modelo-datos'.
+Switched to a new branch 'feature/modelo-datos'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Modelo de la base de datos, ya normalizado"
+[feature/modelo-datos a88c311] Modelo de la base de datos, ya normalizado
+ 1 file changed, 383 insertions(+)
+ create mode 100644 docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 4.98 KiB | 4.98 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..a88c311  feature/modelo-datos -> feature/modelo-datos
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout main 
+branch 'main' set up to track 'origin/main'.
+Switched to a new branch 'main'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+                                                                                       git commit -m "Carpeta para los documentos"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git init
+Initialized empty Git repository in /home/tebogodev/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua/.git/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git remote add origin https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+error: pathspec 'feature/arquitectura' did not match any file(s) known to git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git fetch origin
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 3 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 9.33 KiB | 9.33 MiB/s, done.
+From https://github.com/Zhunhmaybe/Proyecto-Angochagua
+ * [new branch]      develop              -> origin/develop
+ * [new branch]      feature/arquitectura -> origin/feature/arquitectura
+ * [new branch]      feature/hallazgos    -> origin/feature/hallazgos
+ * [new branch]      feature/modelo-datos -> origin/feature/modelo-datos
+ * [new branch]      feature/requisitos   -> origin/feature/requisitos
+ * [new branch]      feature/scripts-sql  -> origin/feature/scripts-sql
+ * [new branch]      main                 -> origin/main
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+branch 'feature/arquitectura' set up to track 'origin/feature/arquitectura'.
+Switched to a new branch 'feature/arquitectura'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   docs/06_arquitectura.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/01_hallazgos.md
+        docs/03_requisitos.md
+        docs/04_modelo_datos.md
+        docs/05_scripts_sql.md
+
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Arquitectura del proyecto"
+[feature/arquitectura b71dfbb] Arquitectura del proyecto
+ 1 file changed, 41 insertions(+)
+ create mode 100644 docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 1.58 KiB | 1.58 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..b71dfbb  feature/arquitectura -> feature/arquitectura
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/modelo-datos
+branch 'feature/modelo-datos' set up to track 'origin/feature/modelo-datos'.
+Switched to a new branch 'feature/modelo-datos'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Modelo de la base de datos, ya normalizado"
+[feature/modelo-datos a88c311] Modelo de la base de datos, ya normalizado
+ 1 file changed, 383 insertions(+)
+ create mode 100644 docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 4.98 KiB | 4.98 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..a88c311  feature/modelo-datos -> feature/modelo-datos
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout main 
+branch 'main' set up to track 'origin/main'.
+Switched to a new branch 'main'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Subiendo carpeta para los documentos"
+[main a4ee289] Subiendo carpeta para los documentos
+ 3 files changed, 131 insertions(+)
+ create mode 100644 docs/01_hallazgos.md
+ create mode 100644 docs/03_requisitos.md
+ create mode 100644 docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git reset
+Unstaged changes after reset:
+D       docs/01_hallazgos.md
+D       docs/03_requisitos.md
+D       docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        deleted:    docs/01_hallazgos.md
+        deleted:    docs/03_requisitos.md
+        deleted:    docs/05_scripts_sql.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        01_hallazgos.md
+        03_requisitos.md
+        05_scripts_sql.md
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+
+no changes added to commit (use "git add" and/or "git commit -a")
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Carpeta para los documentos"
+[main b229a4c] Carpeta para los documentos
+ 3 files changed, 131 deletions(-)
+ delete mode 100644 docs/01_hallazgos.md
+ delete mode 100644 docs/03_requisitos.md
+ delete mode 100644 docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ 
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git init
+Initialized empty Git repository in /home/tebogodev/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua/.git/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git remote add origin https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+error: pathspec 'feature/arquitectura' did not match any file(s) known to git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git fetch origin
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 3 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (3/3), 9.33 KiB | 9.33 MiB/s, done.
+From https://github.com/Zhunhmaybe/Proyecto-Angochagua
+ * [new branch]      develop              -> origin/develop
+ * [new branch]      feature/arquitectura -> origin/feature/arquitectura
+ * [new branch]      feature/hallazgos    -> origin/feature/hallazgos
+ * [new branch]      feature/modelo-datos -> origin/feature/modelo-datos
+ * [new branch]      feature/requisitos   -> origin/feature/requisitos
+ * [new branch]      feature/scripts-sql  -> origin/feature/scripts-sql
+ * [new branch]      main                 -> origin/main
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura
+branch 'feature/arquitectura' set up to track 'origin/feature/arquitectura'.
+Switched to a new branch 'feature/arquitectura'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   docs/06_arquitectura.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/01_hallazgos.md
+        docs/03_requisitos.md
+        docs/04_modelo_datos.md
+        docs/05_scripts_sql.md
+
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Arquitectura del proyecto"
+[feature/arquitectura b71dfbb] Arquitectura del proyecto
+ 1 file changed, 41 insertions(+)
+ create mode 100644 docs/06_arquitectura.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 1.58 KiB | 1.58 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..b71dfbb  feature/arquitectura -> feature/arquitectura
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/modelo-datos
+branch 'feature/modelo-datos' set up to track 'origin/feature/modelo-datos'.
+Switched to a new branch 'feature/modelo-datos'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Modelo de la base de datos, ya normalizado"
+[feature/modelo-datos a88c311] Modelo de la base de datos, ya normalizado
+ 1 file changed, 383 insertions(+)
+ create mode 100644 docs/04_modelo_datos.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git push
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (4/4), 4.98 KiB | 4.98 MiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..a88c311  feature/modelo-datos -> feature/modelo-datos
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout main 
+branch 'main' set up to track 'origin/main'.
+Switched to a new branch 'main'
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+        docs/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Subiendo carpeta para los documentos"
+[main a4ee289] Subiendo carpeta para los documentos
+ 3 files changed, 131 insertions(+)
+ create mode 100644 docs/01_hallazgos.md
+ create mode 100644 docs/03_requisitos.md
+ create mode 100644 docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git reset
+Unstaged changes after reset:
+D       docs/01_hallazgos.md
+D       docs/03_requisitos.md
+D       docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        deleted:    docs/01_hallazgos.md
+        deleted:    docs/03_requisitos.md
+        deleted:    docs/05_scripts_sql.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        01_hallazgos.md
+        03_requisitos.md
+        05_scripts_sql.md
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+
+no changes added to commit (use "git add" and/or "git commit -a")
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git add docs/
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git commit -m "Carpeta para los documentos"
+[main b229a4c] Carpeta para los documentos
+ 3 files changed, 131 deletions(-)
+ delete mode 100644 docs/01_hallazgos.md
+ delete mode 100644 docs/03_requisitos.md
+ delete mode 100644 docs/05_scripts_sql.md
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ 
+^C
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ ^C
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ ^C
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch main
+Your branch is ahead of 'origin/main' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        01_hallazgos.md
+        03_requisitos.md
+        05_scripts_sql.md
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git reset origin/main
+mkdir -p docs
+touch docs/.gitkeep
+git add docs/.gitkeep
+git commit -m "Agrega carpeta docs"
+git push
+[main c68297b] Agrega carpeta docs
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 docs/.gitkeep
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 32 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (4/4), 337 bytes | 337.00 KiB/s, done.
+Total 4 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Zhunhmaybe/Proyecto-Angochagua.git
+   e41e37c..c68297b  main -> main
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/
+error: pathspec 'feature/' did not match any file(s) known to git
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git checkout feature/arquitectura 
+Switched to branch 'feature/arquitectura'
+Your branch is up to date with 'origin/feature/arquitectura'.
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is up to date with 'origin/feature/arquitectura'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        01_hallazgos.md
+        03_requisitos.md
+        05_scripts_sql.md
+        "Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+        Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+        Hito1.md
+        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+        db/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git pull origin main
+From https://github.com/Zhunhmaybe/Proyecto-Angochagua
+ * branch            main       -> FETCH_HEAD
+hint: You have divergent branches and need to specify how to reconcile them.
+hint: You can do so by running one of the following commands sometime before
+hint: your next pull:
+hint:
+hint:   git config pull.rebase false  # merge
+hint:   git config pull.rebase true   # rebase
+hint:   git config pull.ff only       # fast-forward only
+hint:
+hint: You can replace "git config" with "git config --global" to set a default
+hint: preference for all repositories. You can also pass --rebase, --no-rebase,
+hint: or --ff-only on the command line to override the configured default per
+hint: invocation.
+fatal: Need to specify how to reconcile divergent branches.
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ 
+^C
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ ^C
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ ^C
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git pull --no-rebase --no-edit origin main
+From https://github.com/Zhunhmaybe/Proyecto-Angochagua
+ * branch            main       -> FETCH_HEAD
+Merge made by the 'ort' strategy.
+ docs/.gitkeep | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 docs/.gitkeep
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is ahead of 'origin/feature/arquitectura' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	01_hallazgos.md
+	03_requisitos.md
+	05_scripts_sql.md
+	"Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+	Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+	Hito1.md
+	Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+	db/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ ls
+ 01_hallazgos.md    05_scripts_sql.md   docs                                                          Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx   Idea_2.md
+ 03_requisitos.md   db                 'Ficha_campo_ingredientes_saberes_territorio_versión 1.xlsx'   Hito1.md                                        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is ahead of 'origin/feature/arquitectura' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	01_hallazgos.md
+	03_requisitos.md
+	05_scripts_sql.md
+	"Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+	Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+	Hito1.md
+	Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+	db/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git reset
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is ahead of 'origin/feature/arquitectura' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	01_hallazgos.md
+	03_requisitos.md
+	05_scripts_sql.md
+	"Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+	Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+	Hito1.md
+	Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+	db/
+
+nothing added to commit but untracked files present (use "git add" to track)
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ ls
+ 01_hallazgos.md    05_scripts_sql.md   docs                                                          Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx   Idea_2.md
+ 03_requisitos.md   db                 'Ficha_campo_ingredientes_saberes_territorio_versión 1.xlsx'   Hito1.md                                        Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ git status
+On branch feature/arquitectura
+Your branch is ahead of 'origin/feature/arquitectura' by 2 commits.
+  (use "git push" to publish your local commits)
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   docs/06_arquitectura.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	01_hallazgos.md
+	03_requisitos.md
+	05_scripts_sql.md
+	"Ficha_campo_ingredientes_saberes_territorio_versi\303\263n 1.xlsx"
+	Ficha_prueba_ANG-001_ColadaMorada_Zuleta.xlsx
+	Hito1.md
+	Tarea_PoC_Ficha_Ingredientes_Saberes_Territorio.pdf
+	db/
+
+no changes added to commit (use "git add" and/or "git commit -a")
+tebogodev@fedora:~/Universidad/SeptimoSemestre/SoftwareEmpresarial/ProyectoAngochagua$ 
+
 
 | Problema | Corrección |
 |---|---|
