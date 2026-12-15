@@ -35,3 +35,10 @@
 | H-12 | Campo con varios valores | 1_Datos_generales!B8 | Las coordenadas GPS van en una sola celda («lat, long»). | Dos columnas: `latitud` y `longitud`. |
 | H-13 | Mantenimiento | Listas; Instrucciones!B10 | Las instrucciones dicen que se pueden añadir opciones al final de cada columna «ajustando el rango», pero 30 de las 33 validaciones usan rangos fijos sin nombre. Si alguien añade una opción y no edita la validación, la opción nueva no aparece en el desplegable. | Los catálogos son tablas de la base (`02_catalogos.sql`). Una opción nueva se agrega como una fila y aparece de inmediato en el formulario. |
 | H-14 | Inconsistencia | 2_Ingredientes!F6; 3_Preparacion!C5 | Las filas de ejemplo no cumplen sus propias reglas. En F6 se escribió «—», que no está en la lista *ValorEnerg*. En C5 el paso de ejemplo usa el ingrediente N° 2 («maíz negro»), pero el único ingrediente de ejemplo es el mortiño. | En la PoC, los ejemplos son texto de ayuda en los campos y no datos. Así no se cuentan ni se validan. |
+
+### 1.4 Tiempo de llenado en Excel
+| Dato | Valor |
+|---|---|
+| Ficha llenada | Ficha de ejemplo, con datos ficticios |
+| Tiempo aproximado | **40 minutos** |
+| Uso | Tiempo de referencia para comparar con la PoC en la Actividad 8 (prueba con usuarios) |
