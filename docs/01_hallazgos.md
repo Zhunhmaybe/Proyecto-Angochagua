@@ -17,7 +17,7 @@
 | 4_Resumen | Datos del plato, totales de ingredientes, disponibilidad y preparación | 13 fórmulas: 4 `IF` (copian plato, comunidad, código y significado), 8 `COUNTA` / `COUNTIF` y `B23 = '3_Preparacion'!H32/60` |
 | Listas | 33 listas, 371 opciones. 19 tienen «Otro» para escribir; Sexo tiene «Otro / prefiere no decir» | Nombres definidos solo para `CatAnimal`, `PartesAnimal` y `PartesVegetal`; las otras 30 validaciones usan rangos fijos (`Listas!$B$2:$B$7`). La lista *Piso* no se usa |
 
-### 1.3 Hallazgos
+### 1.2 Hallazgos
 
 | ID | Tipo | Hoja y celda | Problema | Decisión del equipo |
 |---|---|---|---|---|
@@ -36,9 +36,9 @@
 | H-13 | Mantenimiento | Listas; Instrucciones!B10 | Las instrucciones dicen que se pueden añadir opciones al final de cada columna «ajustando el rango», pero 30 de las 33 validaciones usan rangos fijos sin nombre. Si alguien añade una opción y no edita la validación, la opción nueva no aparece en el desplegable. | Los catálogos son tablas de la base (`02_catalogos.sql`). Una opción nueva se agrega como una fila y aparece de inmediato en el formulario. |
 | H-14 | Inconsistencia | 2_Ingredientes!F6; 3_Preparacion!C5 | Las filas de ejemplo no cumplen sus propias reglas. En F6 se escribió «—», que no está en la lista *ValorEnerg*. En C5 el paso de ejemplo usa el ingrediente N° 2 («maíz negro»), pero el único ingrediente de ejemplo es el mortiño. | En la PoC, los ejemplos son texto de ayuda en los campos y no datos. Así no se cuentan ni se validan. |
 
-### 1.4 Tiempo de llenado en Excel
+### 1.3 Tiempo de llenado en Excel
 | Dato | Valor |
 |---|---|
-| Ficha llenada | Ficha de ejemplo, con datos ficticios |
+| Ficha llenada | Ficha de ejemplo con datos ficticios ([`06_ficha_ejemplo.xlsx`](06_ficha_ejemplo.xlsx)) |
 | Tiempo aproximado | **40 minutos** |
 | Uso | Tiempo de referencia para comparar con la PoC en la Actividad 8 (prueba con usuarios) |
