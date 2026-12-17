@@ -6,6 +6,8 @@
 -- Motor   : PostgreSQL 16+
 -- ============================================================================
 
+SET client_encoding = 'UTF8';
+
 CREATE EXTENSION IF NOT EXISTS pgcrypto;
 
 -- ----------------------------------------------------------------------------
@@ -71,6 +73,7 @@ CREATE TABLE ficha (
     codigo                 VARCHAR(20) NOT NULL UNIQUE,
     estado                 VARCHAR(12) NOT NULL DEFAULT 'BORRADOR',
     fecha_registro         DATE,
+    hora_registro          TIME,
     comunidad_id           INT REFERENCES comunidad(id),
     latitud                NUMERIC(9,6),
     longitud               NUMERIC(9,6),

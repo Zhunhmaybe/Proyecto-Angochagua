@@ -1,0 +1,33 @@
+# Entorno y secretos (nunca subir credenciales reales)
+.env
+.env.local
+.env.*.local
+
+# Python / FastAPI
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / React / Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs y temporales
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+backend/storage_local/
+
+# IDEs / Editores
+.vscode/
+.idea/
+*.swp
+*.swo
